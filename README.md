@@ -1,6 +1,9 @@
 # Company Policy MCP Server
 
 A small MCP server that lets an AI client answer questions about company policies.
+# Policy MCP Server
+
+[![M8ven Score](https://m8ven.ai/badge/mcp/charlemaro-policy-mcp-server-73pw42?v=6d5489a31ab0f7d44a6ed55a50ed5166)](https://m8ven.ai/mcp/charlemaro-policy-mcp-server-73pw42?s=readme)
 
 ## Project layout
 
